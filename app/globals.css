@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-void: #050911;
+  --color-surface: #0a121e;
+  --color-elevated: #0f1a2b;
+  --color-aero: #38bdf8;
+  --color-aero-deep: #1e88e5;
+  --color-ink: #f2f6fa;
+  --color-ink-muted: #8da2bc;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-void: #050911;
+  --bg-surface: #0a121e;
+  --bg-elevated: #0f1a2b;
+  --accent-blue: #1e88e5;
+  --accent-sky: #38bdf8;
+  --accent-emerald: #10b981;
+  --text-primary: #f2f6fa;
+  --text-secondary: #8da2bc;
+  --text-muted: #52657c;
+  --border-subtle: rgba(148, 190, 245, 0.1);
+}
+
+html {
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(30, 136, 229, 0.38);
+  color: #f2f6fa;
+}
+
+/* Subtle architectural blueprint grid background */
+.bg-aero-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050911;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #142338;
+  border-radius: 9999px;
+  border: 2px solid #050911;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1e88e5;
+}
+
+/* Mask reveal utility */
+@keyframes revealUp {
+  from {
+    transform: translateY(108%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+.animate-mask-reveal {
+  animation: revealUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
