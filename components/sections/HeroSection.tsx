@@ -4,7 +4,6 @@ import React from "react";
 import { ArrowDownRight, ArrowUpRight, Compass, Crosshair, Droplets } from "lucide-react";
 import { HeroCanvas } from "@/components/canvas/HeroCanvas";
 import { MagneticButton } from "@/components/ui/MagneticButton";
-import { DRONEX_CONTACT } from "@/lib/constants";
 
 const HEADLINE_LINES = [
   "Pulverização agrícola",
@@ -42,7 +41,7 @@ export function HeroSection() {
         <div className="inline-flex flex-wrap items-center gap-3 rounded-full border border-[#38BDF8]/25 bg-[#08111F]/80 px-3.5 py-1.5 backdrop-blur-md">
           <span className="h-2 w-2 rounded-full bg-[#38BDF8] shadow-[0_0_10px_#38BDF8]" />
           <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#C5D8EE]">
-            {DRONEX_CONTACT.coordinates} • BASE NANUQUE - MG
+            BASE NANUQUE - MG
           </span>
           <span className="hidden h-3 w-px bg-[#94BEF5]/20 sm:inline-block" />
           <span className="hidden font-mono text-[11px] uppercase tracking-[0.14em] text-[#38BDF8] sm:inline-block">

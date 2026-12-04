@@ -89,7 +89,7 @@ export function Footer() {
             exclusivo de pulverização agrícola com drones.
           </p>
           <p className="font-mono text-[11px] tracking-[0.12em]">
-            {DRONEX_CONTACT.coordinates} • NANUQUE / MINAS GERAIS
+            NANUQUE / MINAS GERAIS
           </p>
         </div>
       </div>

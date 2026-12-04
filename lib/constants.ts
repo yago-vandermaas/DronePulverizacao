@@ -55,7 +55,6 @@ export const DRONEX_CONTACT = {
   shortName: "DroneX",
   cityBase: "Nanuque - MG",
   regionCoverage: "Vale do Mucuri, Extremo Sul da Bahia e Norte do Espírito Santo",
-  coordinates: "17°50'20\"S 40°21'14\"W",
   whatsappNumber: "5533999842100",
   whatsappDisplay: "(33) 99984-2100",
   email: "contato@dronexagro.com.br",
