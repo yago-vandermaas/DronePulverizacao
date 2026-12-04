@@ -1,11 +1,11 @@
 import React from "react";
 import { ArrowUpRight, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
-import { DroneXLogo } from "@/components/brand/DroneXLogo";
-import { DRONEX_CONTACT, REGIONAL_MUNICIPALITIES } from "@/lib/constants";
+import { BrandLogo } from "@/components/brand/BrandLogo";
+import { SITE_CONTACT, REGIONAL_MUNICIPALITIES } from "@/lib/constants";
 
 export function Footer() {
-  const whatsappUrl = `https://wa.me/${DRONEX_CONTACT.whatsappNumber}?text=${encodeURIComponent(
-    "Olá, equipe DroneX! Gostaria de informações sobre pulverização agrícola com drones na minha propriedade."
+  const whatsappUrl = `https://wa.me/${SITE_CONTACT.whatsappNumber}?text=${encodeURIComponent(
+    "Olá, equipe DronePulverização! Gostaria de informações sobre pulverização agrícola com drones na minha propriedade."
   )}`;
 
   return (
@@ -13,7 +13,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <DroneXLogo showSubtext />
+            <BrandLogo showSubtext />
             <p className="mt-5 max-w-md text-sm leading-relaxed text-[#8DA2BC]">
               Prestação especializada de serviços de pulverização agrícola com
               drones de alta precisão. Atuando em Nanuque - MG e toda a região
@@ -32,7 +32,7 @@ export function Footer() {
               Área de Cobertura
             </h3>
             <p className="mt-3 text-sm text-[#8DA2BC]">
-              {DRONEX_CONTACT.regionCoverage}
+              {SITE_CONTACT.regionCoverage}
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
               {REGIONAL_MUNICIPALITIES.map((city) => (
@@ -53,7 +53,7 @@ export function Footer() {
             <ul className="mt-4 space-y-3 text-sm text-[#C6D5E6]">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#38BDF8]" />
-                <span>{DRONEX_CONTACT.cityBase}</span>
+                <span>{SITE_CONTACT.cityBase}</span>
               </li>
               <li>
                 <a
@@ -63,21 +63,21 @@ export function Footer() {
                   className="inline-flex items-center gap-2.5 transition-colors hover:text-[#38BDF8]"
                 >
                   <Phone className="h-4 w-4 shrink-0 text-[#38BDF8]" />
-                  <span>WhatsApp: {DRONEX_CONTACT.whatsappDisplay}</span>
+                  <span>WhatsApp: {SITE_CONTACT.whatsappDisplay}</span>
                   <ArrowUpRight className="h-3.5 w-3.5 opacity-70" />
                 </a>
               </li>
               <li>
                 <a
-                  href={`mailto:${DRONEX_CONTACT.email}`}
+                  href={`mailto:${SITE_CONTACT.email}`}
                   className="inline-flex items-center gap-2.5 transition-colors hover:text-[#38BDF8]"
                 >
                   <Mail className="h-4 w-4 shrink-0 text-[#38BDF8]" />
-                  <span>{DRONEX_CONTACT.email}</span>
+                  <span>{SITE_CONTACT.email}</span>
                 </a>
               </li>
               <li className="font-mono text-xs text-[#6B829E]">
-                Instagram: {DRONEX_CONTACT.instagram}
+                Instagram: {SITE_CONTACT.instagram}
               </li>
             </ul>
           </div>
@@ -85,7 +85,7 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col gap-3 border-t border-[#94BEF5]/10 pt-6 text-xs text-[#6B829E] sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {DRONEX_CONTACT.company}. Serviço
+            © {new Date().getFullYear()} {SITE_CONTACT.company}. Serviço
             exclusivo de pulverização agrícola com drones.
           </p>
           <p className="font-mono text-[11px] tracking-[0.12em]">

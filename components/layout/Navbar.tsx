@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, Radio, X } from "lucide-react";
-import { DroneXLogo } from "@/components/brand/DroneXLogo";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 
 const NAV_LINKS = [
@@ -36,10 +36,10 @@ export function Navbar() {
       >
         <a
           href="#topo"
-          aria-label="DroneX Soluções Agropecuárias — Início"
+          aria-label="DronePulverização Soluções Agropecuárias — Início"
           className="focus:outline-none"
         >
-          <DroneXLogo compact />
+          <BrandLogo compact />
         </a>
 
         <div className="hidden items-center gap-2 rounded-full border border-[#38BDF8]/20 bg-[#0A1626]/80 px-3 py-1 xl:flex">

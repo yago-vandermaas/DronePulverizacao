@@ -22,13 +22,13 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DroneX — Pulverização Agrícola com Drones em Nanuque - MG e Região",
+  title: "DronePulverização — Pulverização Agrícola com Drones em Nanuque - MG e Região",
   description:
     "Serviços especializados de pulverização agrícola com drones para café, pastagens e lavouras de todos os portes em Nanuque - MG, Vale do Mucuri, Sul da Bahia e Norte do ES.",
   keywords: [
     "pulverização com drone Nanuque MG",
     "pulverização agrícola drone café",
-    "DroneX Soluções Agropecuárias",
+    "DronePulverização Soluções Agropecuárias",
     "pulverização aérea Vale do Mucuri",
     "drone agrícola Minas Gerais",
   ],

@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import { ArrowUpRight, MessageSquareText, Send, ShieldCheck } from "lucide-react";
-import { DRONEX_CONTACT, REGIONAL_MUNICIPALITIES } from "@/lib/constants";
+import { SITE_CONTACT, REGIONAL_MUNICIPALITIES } from "@/lib/constants";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 
 const CROP_OPTIONS = [
@@ -38,7 +38,7 @@ export function ContactEstimator() {
       : "A avaliar com a equipe";
 
     return [
-      `Olá, equipe DroneX! Gostaria de solicitar informações e orçamento para pulverização agrícola com drone.`,
+      `Olá, equipe DronePulverização! Gostaria de solicitar informações e orçamento para pulverização agrícola com drone.`,
       ``,
       `• Solicitante: ${producerLine}${propertyLine}`,
       `• Município / Região: ${city.trim() || "Nanuque - MG e região"}`,
@@ -49,7 +49,7 @@ export function ContactEstimator() {
   }, [name, farmName, city, crop, area, applicationType]);
 
   const whatsappHref = useMemo(() => {
-    return `https://wa.me/${DRONEX_CONTACT.whatsappNumber}?text=${encodeURIComponent(
+    return `https://wa.me/${SITE_CONTACT.whatsappNumber}?text=${encodeURIComponent(
       formattedMessage
     )}`;
   }, [formattedMessage]);
@@ -97,7 +97,7 @@ export function ContactEstimator() {
                     <span>Prévia da mensagem para WhatsApp</span>
                   </div>
                   <span className="font-mono text-[10px] uppercase tracking-wider text-[#6982A0]">
-                    {DRONEX_CONTACT.whatsappDisplay}
+                    {SITE_CONTACT.whatsappDisplay}
                   </span>
                 </div>
                 <pre className="whitespace-pre-wrap font-sans text-xs leading-relaxed text-[#B5C6DA]">
@@ -123,13 +123,13 @@ export function ContactEstimator() {
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div>
                 <label
-                  htmlFor="dronex-name"
+                  htmlFor="contact-name"
                   className="mb-1.5 block font-mono text-[11px] uppercase tracking-[0.14em] text-[#8DA2BC]"
                 >
                   Seu nome
                 </label>
                 <input
-                  id="dronex-name"
+                  id="contact-name"
                   type="text"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
@@ -140,13 +140,13 @@ export function ContactEstimator() {
 
               <div>
                 <label
-                  htmlFor="dronex-farm"
+                  htmlFor="contact-farm"
                   className="mb-1.5 block font-mono text-[11px] uppercase tracking-[0.14em] text-[#8DA2BC]"
                 >
                   Propriedade / Fazenda (opcional)
                 </label>
                 <input
-                  id="dronex-farm"
+                  id="contact-farm"
                   type="text"
                   value={farmName}
                   onChange={(e) => setFarmName(e.target.value)}
@@ -159,13 +159,13 @@ export function ContactEstimator() {
             {/* City with quick regional chips */}
             <div>
               <label
-                htmlFor="dronex-city"
+                htmlFor="contact-city"
                 className="mb-1.5 block font-mono text-[11px] uppercase tracking-[0.14em] text-[#8DA2BC]"
               >
                 Município / Localidade
               </label>
               <input
-                id="dronex-city"
+                id="contact-city"
                 type="text"
                 value={city}
                 onChange={(e) => setCity(e.target.value)}
@@ -193,13 +193,13 @@ export function ContactEstimator() {
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div>
                 <label
-                  htmlFor="dronex-crop"
+                  htmlFor="contact-crop"
                   className="mb-1.5 block font-mono text-[11px] uppercase tracking-[0.14em] text-[#8DA2BC]"
                 >
                   Cultura principal
                 </label>
                 <select
-                  id="dronex-crop"
+                  id="contact-crop"
                   value={crop}
                   onChange={(e) => setCrop(e.target.value)}
                   className="w-full rounded-xl border border-[#94BEF5]/16 bg-[#050B14] px-3.5 py-2.5 text-sm text-[#F2F6FA] outline-none transition-colors focus:border-[#38BDF8]"
@@ -214,13 +214,13 @@ export function ContactEstimator() {
 
               <div>
                 <label
-                  htmlFor="dronex-area"
+                  htmlFor="contact-area"
                   className="mb-1.5 block font-mono text-[11px] uppercase tracking-[0.14em] text-[#8DA2BC]"
                 >
                   Área aproximada (hectares)
                 </label>
                 <input
-                  id="dronex-area"
+                  id="contact-area"
                   type="text"
                   value={area}
                   onChange={(e) => setArea(e.target.value)}

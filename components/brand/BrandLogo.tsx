@@ -1,16 +1,16 @@
 import React from "react";
 
-interface DroneXLogoProps {
+interface BrandLogoProps {
   className?: string;
   showSubtext?: boolean;
   compact?: boolean;
 }
 
-export function DroneXLogo({
+export function BrandLogo({
   className = "",
   showSubtext = false,
   compact = false,
-}: DroneXLogoProps) {
+}: BrandLogoProps) {
   return (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
       <svg
@@ -24,7 +24,7 @@ export function DroneXLogo({
       >
         <defs>
           <linearGradient
-            id="dronex-blue-grad"
+            id="brand-blue-grad"
             x1="6"
             y1="6"
             x2="38"
@@ -86,10 +86,10 @@ export function DroneXLogo({
           strokeDasharray="6 3"
         />
 
-        {/* Precision X airframe */}
+        {/* Quadcopter airframe */}
         <path
           d="M11 11L33 33M33 11L11 33"
-          stroke="url(#dronex-blue-grad)"
+          stroke="url(#brand-blue-grad)"
           strokeWidth="2.6"
           strokeLinecap="round"
         />
@@ -105,9 +105,13 @@ export function DroneXLogo({
       </svg>
 
       <div className="flex flex-col leading-none">
-        <div className="flex items-baseline tracking-[-0.04em] font-display font-bold text-lg sm:text-xl">
-          <span className="text-[#F2F6FA]">DRONE</span>
-          <span className="text-[#38BDF8]">X</span>
+        <div
+          className={`flex items-baseline whitespace-nowrap tracking-[-0.03em] font-display font-bold ${
+            compact ? "text-base sm:text-lg" : "text-lg sm:text-xl"
+          }`}
+        >
+          <span className="text-[#F2F6FA]">Drone</span>
+          <span className="text-[#38BDF8]">Pulverização</span>
         </div>
         {showSubtext ? (
           <span className="mt-1 font-mono text-[9.5px] uppercase tracking-[0.22em] text-[#8DA2BC]">
@@ -118,4 +122,3 @@ export function DroneXLogo({
     </div>
   );
 }
-

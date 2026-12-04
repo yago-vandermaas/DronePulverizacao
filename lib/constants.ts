@@ -50,15 +50,15 @@ export interface ComplianceItem {
   description: string;
 }
 
-export const DRONEX_CONTACT = {
-  company: "DroneX — Soluções Agropecuárias",
-  shortName: "DroneX",
+export const SITE_CONTACT = {
+  company: "DronePulverização — Soluções Agropecuárias",
+  shortName: "DronePulverização",
   cityBase: "Nanuque - MG",
   regionCoverage: "Vale do Mucuri, Extremo Sul da Bahia e Norte do Espírito Santo",
   whatsappNumber: "5533999842100",
   whatsappDisplay: "(33) 99984-2100",
-  email: "contato@dronexagro.com.br",
-  instagram: "@dronex.agro",
+  email: "contato@dronepulverizacao.com.br",
+  instagram: "@dronepulverizacao",
   hours: "Segunda a Sábado • Operações no amanhecer e entardecer",
 };
 
@@ -137,7 +137,7 @@ export const BENTO_SERVICES: BentoItem[] = [
       "Nossa equipe chega à sua propriedade com veículo equipado, misturador dedicado de calda limpa, geradores de recarga rápida e estação meteorológica portátil. Você acompanha tudo sem parar o restante da fazenda.",
     specs: ["Misturador rápido de calda", "Geração própria em campo", "Logística zero para o produtor"],
     image: "/images/field-mobile-unit.jpg",
-    imageAlt: "Unidade móvel autônoma da DroneX em operação de campo ao entardecer com operador RTK",
+    imageAlt: "Unidade móvel autônoma da DronePulverização em operação de campo ao entardecer com operador RTK",
     span: "standard",
   },
   {
@@ -221,7 +221,7 @@ export const CROPS_LIST: CropItem[] = [
     highlight: true,
     headline: "Proteção completa do ponteiro ao baixeiro sem quebrar um único ramo.",
     description:
-      "Lavouras de café adensadas ou em morros sofrem com o trator: quebra de galhos produtivos, derrubada de chumbinho e dificuldade de acesso após chuvas. A pulverização com drones DroneX entrega cobertura homogênea com vórtice descendente e zero dano mecânico.",
+      "Lavouras de café adensadas ou em morros sofrem com o trator: quebra de galhos produtivos, derrubada de chumbinho e dificuldade de acesso após chuvas. A pulverização com drones DronePulverização entrega cobertura homogênea com vórtice descendente e zero dano mecânico.",
     targets: [
       "Fungicidas para ferrugem e cercosporiose",
       "Controle de broca e bicho-mineiro",
@@ -298,7 +298,7 @@ export const CROPS_LIST: CropItem[] = [
     ],
     operationalGain: "Atendimento sob medida independente do tamanho do talhão.",
     image: "/images/field-mobile-unit.jpg",
-    imageAlt: "Equipe técnica DroneX preparando operação de voo na propriedade rural",
+    imageAlt: "Equipe técnica DronePulverização preparando operação de voo na propriedade rural",
   },
 ];
 

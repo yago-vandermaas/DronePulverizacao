@@ -100,7 +100,7 @@ function StepVisualDiagram({ step }: { step: ProcessStep }) {
       <div className="relative h-52 overflow-hidden rounded-xl border border-[#38BDF8]/20 bg-[#060E1B]">
         <Image
           src="/images/nozzle-atomization.jpg"
-          alt="Pulverização de precisão com bicos centrífugos DroneX"
+          alt="Pulverização de precisão com bicos centrífugos DronePulverização"
           fill
           sizes="(max-width: 1024px) 100vw, 50vw"
           className="object-cover"

@@ -189,7 +189,7 @@ export function CropsAndCompliance() {
                   </div>
 
                   <div className="mt-6 border-t border-[#94BEF5]/10 pt-3 font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#6982A0]">
-                    Protocolo Padrão DroneX
+                    Protocolo Padrão DronePulverização
                   </div>
                 </div>
               </SpotlightCard>

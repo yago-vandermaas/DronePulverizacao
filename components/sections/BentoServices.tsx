@@ -23,7 +23,7 @@ export function BentoServices() {
             </div>
 
             <h2 className="mt-4 font-display text-3xl font-bold tracking-[-0.03em] text-[#F2F6FA] sm:text-5xl">
-              Por que o produtor rural da região escolhe a DroneX.
+              Por que o produtor rural da região escolhe a DronePulverização.
             </h2>
           </div>
 
